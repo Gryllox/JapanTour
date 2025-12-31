@@ -10,16 +10,34 @@ section h3,
 form button {
     font-family: "Bebas Neue", sans-serif;
     font-weight: normal;
+    background-color: #f5f5f5;
+    color: #BC002D;
 }
+
+#About img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+#About .container {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
 
 body, input, textarea {
     font-family: "Bebas Neue", sans-serif;
+    background-color: #f5f5f5;
+    color: #1c1c1c;
 }
 
 header {
     padding: 16px 0;
-    background-color: darkslateblue;
-    color: aliceblue;
+    background-color: #BC002D;
+    color: #f5f5f5;
 }
 
 header nav li {
@@ -29,15 +47,15 @@ header nav li {
 }
 
 header nav li a {
-    color: aliceblue;
+    color: #f5f5f5;
     text-decoration: none;
 
 }
 
 .container {
-    max-width: 1280px;
-    width: 100%;
-    margin: 0 auto;
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
 }
 
 header .container {
@@ -77,15 +95,18 @@ section .container > div {
 }
 
 section {
-    padding: 24px 0;
+    padding: 60px 0;
 }
 
 section h2 {
-    margin-bottom: 16px;
+    color: #BC002D;
+    font-size: 28px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
 }
 
 section {
-    color: darkslateblue;
+    color: #BC002D;
 }
 
 section p {
@@ -112,15 +133,30 @@ section p {
 .contact-methods {
     display: flex;
     justify-content: space-between;
+    gap: 40px;
+    margin-top: 20px;
 }
 
 form input,
-textarea,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
 form button {
-    display: block;
-    width: 320px;
-    margin-bottom: 8px;
-    padding: 8px;
+    background-color: #BC002D;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #9c0025;
 }
 
 form textarea {
@@ -133,22 +169,23 @@ section h3 {
 }
 
 form button {
-    background-color: darkslateblue;
-    color: aliceblue;
+    background-color: #BC002D;
+    color: #f5f5f5;
     border: none;
     cursor: pointer;
 }
 
 form button:hover {
-    background-color: rgb(55, 43, 138);
+    background-color: #ff003c;
 }
 
 input:focus textarea:focus {
-    outline-color: darkslateblue;
+    outline-color: #BC002D;
 }
 
 footer {
-    background-color: darkslateblue;
-    color: aliceblue;
-    padding: 16px 0;
+    background-color: #1c1c1c;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
 }
